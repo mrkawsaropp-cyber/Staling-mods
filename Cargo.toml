@@ -1,0 +1,8 @@
+[package]
+name = "mod-starling_economy_shop_sunrise"
+version = "3.3.2"
+edition = "2024"
+publish = false
+
+[dependencies]
+sunrise-mod-api = { path = ".sunrise/sdk/api/crates/sunrise-mod-api" }

@@ -1,0 +1,12 @@
+id = "starling_economy_shop_sunrise"
+name = "Economy Shop (Sunrise)"
+version = "3.3.2"
+description = "Economy shop with a new Enchanting Items category, bookshelves, enchanting tables, grindstones and books, expanded catalogue, 12-hour market pricing, market trends, centered categories, and a detailed private player join welcome card branded Mr.Kawsar, plus Shop Rank progression based on unique quality-ranked per-item Shop XP for purchases and sales, manually claimable by players, with a dedicated Mob Spawn Eggs category for naturally spawning hostile mobs and an expanded vanilla item catalogue and daily monster-loot hunt missions, plus VIP purchase discounts, VIP selling bonuses, and a separate VIP-only daily mission section with exclusive rewards."
+authors = ["Mr.Kawsar"]
+api = "0.2"
+side = "both"
+capabilities = ["registries"]
+
+[native]
+game = "26.3"
+sunrise = "814d486a73389a36d02a4e5b1e04e43edd13a439"
